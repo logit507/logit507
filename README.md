@@ -7,15 +7,15 @@
 
 #### ⭐ Recent Stars
 
-- [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) - Chat Demo (1 day ago)
-- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. (2 days ago)
+- [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) - Chat Demo (3 days ago)
+- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. (4 days ago)
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (1 week ago)
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you&#39;re running. (2 weeks ago)
-- [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player (2 weeks ago)
+- [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player (3 weeks ago)
 - [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) - Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。 (3 weeks ago)
 - [storytold/craft-anything](https://github.com/storytold/craft-anything) - Craft Anything: understand how any software works, and craft your own. (3 weeks ago)
-- [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) - 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. (3 weeks ago)
-- [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework (3 weeks ago)
+- [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) - 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. (4 weeks ago)
+- [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework (4 weeks ago)
 - [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) - A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo. (1 month ago)
 
 #### 👯 Check out some of my recent followers
